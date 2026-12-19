@@ -286,20 +286,18 @@ body:hover #cursor { opacity:1; }
 <div id="ui">
   <div class="channels-top">
   <div class="channels" id="channels">
-    <div class="ch-card ch-uno offline">
+    <div class="ch-card ch-uno">
       <div class="ch-num"><div class="ch-dot"></div>UNO</div>
-      <div class="ch-off">OFFLINE</div>
-      <div class="ch-format" id="uno-c-now">BACK ON AIR 02.01.2027</div>
+      <div class="ch-format" id="uno-c-now">CONNECTING…</div>
       <div class="card-controls">
         <button class="card-play" id="uno-c-play" onclick="toggleCard('uno')" aria-label="Play UNO"><svg viewBox="0 0 10 10"><polygon id="uno-c-icon" points="2,1 9,5 2,9"></polygon></svg></button>
         <div class="card-wave" id="uno-c-wave"><i></i><i></i><i></i><i></i><i></i></div>
         <div class="card-vol" id="uno-c-volbar"><div class="card-vol-fill" id="uno-c-vol"></div></div>
       </div>
     </div>
-    <div class="ch-card ch-dos offline">
+    <div class="ch-card ch-dos">
       <div class="ch-num"><div class="ch-dot"></div>DOS</div>
-      <div class="ch-off">OFFLINE</div>
-      <div class="ch-format" id="dos-c-now">BACK ON AIR 02.01.2027</div>
+      <div class="ch-format" id="dos-c-now">CONNECTING…</div>
       <div class="card-controls">
         <button class="card-play" id="dos-c-play" onclick="toggleCard('dos')" aria-label="Play DOS"><svg viewBox="0 0 10 10"><polygon id="dos-c-icon" points="2,1 9,5 2,9"></polygon></svg></button>
         <div class="card-wave" id="dos-c-wave"><i></i><i></i><i></i><i></i><i></i></div>
@@ -446,7 +444,7 @@ if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
 // single place to point at a filtered endpoint later (e.g. api.selexiones.com)
 /* UNDER RECONSTRUCTION: AzuraCast channels are offline until Feb 1 2027.
    Flip to false at relaunch (and remove the .offline class + .recon block). */
-const STATION_OFFLINE = true;
+const STATION_OFFLINE = false;
 const AZURACAST_BASE = 'https://stream.selexiones.com';
 const STREAMS = {
   uno: AZURACAST_BASE + '/listen/uno/radio.mp3',
