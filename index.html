@@ -215,6 +215,8 @@ body:hover #cursor { opacity:1; }
 .ch-card.offline .ch-dot { background:rgba(240,216,240,.25) !important; box-shadow:none !important; }
 .ch-card.offline .ch-format { color:rgba(240,216,240,.55) !important; }
 .channels-top { flex-direction:column; align-items:center; }
+/* topbar is opaque now: start the channel cards below it instead of under it */
+@media (min-width:769px){ .channels-top { padding-top:68px; } }
 .top-mix { pointer-events:all; margin-top:14px; font-family:'Share Tech Mono',monospace; font-size:13px; letter-spacing:3px; color:#fff; text-decoration:none; border:1px solid var(--pink-bright); background:rgba(224,64,160,.18); padding:10px 16px; box-shadow:0 0 14px rgba(224,64,160,.35); transition:all .15s; text-align:center; }
 .top-mix:hover { background:var(--pink); box-shadow:0 0 22px rgba(240,96,192,.6); }
 @media (max-width:768px){ #ui { justify-content:flex-start !important; } .top-mix { font-size:11px; letter-spacing:2px; width:100%; max-width:340px; } }

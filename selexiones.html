@@ -211,6 +211,15 @@ html.lite .hero-glyphs .gp { animation:none; }
   cursor:pointer; white-space:nowrap; transition:all .15s; }
 .tb-subscribe-btn:hover { background:rgba(224,64,160,.18); }
 @media (max-width: 1180px){ .tb-subscribe { display:none; } }
+/* topbar needs ~1750px with everything in it: shed pieces as the window narrows so
+   DONATE never gets pushed off-screen (status line is repeated in the hero) */
+@media (max-width: 1760px){ .tb-right .tb-status { display:none; } }
+@media (max-width: 1560px){
+  .tb-link { padding:0 14px; font-size:12px; }
+  .tb-brand { padding:0 16px; font-size:18px; letter-spacing:3px; }
+}
+@media (max-width: 1380px){ .tb-subscribe { display:none; } }
+@media (max-width: 1120px){ .tb-link { padding:0 9px; letter-spacing:2px; } }
 
 /* ── PROGRESS ── */
 .progress { position:fixed; right:20px; top:50%; transform:translateY(-50%);
@@ -616,7 +625,7 @@ html.lite .hero-glyphs .gp { animation:none; }
   .tb-right { padding:0 14px; gap:5px; letter-spacing:2px; }
 }
 
-@media (max-width: 980px){
+@media (max-width: 1050px){
   .tb-links { display:none; }
   .tb-brand { flex:1; border-right:none; }
   .tb-right { border-left:1px solid rgba(255,113,206,.3); }
@@ -665,6 +674,14 @@ html.lite .hero-glyphs .gp { animation:none; }
   .footer-bar { padding:0 14px; justify-content:center; }
   .fb-l { display:none; }
   .fb-r { font-size:12px; letter-spacing:2px; }
+}
+@media (max-width: 440px){
+  /* keep DONATE fully on-screen on phones */
+  .tb-brand { font-size:15px; letter-spacing:2px; padding:0 12px; min-width:0; }
+  .tb-right { padding:0 8px; }
+  .tb-lang { margin-left:0; }
+  .tb-lang button { padding:5px 4px; }
+  .tb-donate { padding:6px 10px; letter-spacing:1px; }
 }
 
 @media (max-width: 560px){
